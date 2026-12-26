@@ -1,0 +1,68 @@
+{
+  "train_samples": 1000,
+  "test_samples": 1000,
+  "hybrid": {
+    "precision": 0.937007874015748,
+    "recall": 0.7933333333333333,
+    "f1": 0.8592057761732852,
+    "tn": 842,
+    "fp": 8,
+    "fn": 31,
+    "tp": 119,
+    "false_alarm_rate": 0.009411764705882352
+  },
+  "recall_by_attack": {
+    "spoof_full": 0.5866666666666667,
+    "surge": 1.0
+  },
+  "baseline_voltage_rule": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+  },
+  "baseline_voltage_plus_deltaP_rule": {
+    "precision": 1.0,
+    "recall": 0.8533333333333334,
+    "f1": 0.920863309352518
+  },
+  "fit_seconds": 0.07713062800002035,
+  "partial_spoof": {
+    "hybrid": {
+      "precision": 0.7142857142857143,
+      "recall": 0.3333333333333333,
+      "f1": 0.45454545454545453
+    },
+    "voltage_rule": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "voltage_plus_deltaP_rule": {
+      "precision": 1.0,
+      "recall": 0.6266666666666667,
+      "f1": 0.7704918032786885
+    }
+  },
+  "event_level": {
+    "spoof_full": {
+      "episodes": 100,
+      "tripped": 56,
+      "avg_seconds_to_trip": 5.517857142857142
+    },
+    "spoof_partial": {
+      "episodes": 100,
+      "tripped": 31,
+      "avg_seconds_to_trip": 7.209677419354839
+    },
+    "surge": {
+      "episodes": 100,
+      "tripped": 100,
+      "avg_seconds_to_trip": 4.38
+    },
+    "no_attack (false trips)": {
+      "episodes": 100,
+      "tripped": 0,
+      "avg_seconds_to_trip": null
+    }
+  }
+}
